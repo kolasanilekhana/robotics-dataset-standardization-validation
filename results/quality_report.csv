@@ -1,0 +1,3 @@
+dataset,display_name,rows,episodes,observed_fps,expected_fps_config,sampling_rate_error_pct,timestamp_coverage_pct,state_coverage_pct,action_coverage_pct,hard_errors,warnings,status,timestamp_missing_rows,non_monotonic_or_nonpositive_intervals,duplicate_timestamps,frame_index_gaps,missing_state_rows,missing_action_rows,unspecified_coordinate_frame_rows,unspecified_unit_rows
+aloha_sim,ALOHA Sim,360,2,50.0044,50.0,0.01,100.0,100.0,100.0,0,720,PASS,0,0,0,0,0,0,360,360
+pusht,PushT,360,3,10.0003,10.0,0.0,100.0,100.0,100.0,0,720,PASS,0,0,0,0,0,0,360,360

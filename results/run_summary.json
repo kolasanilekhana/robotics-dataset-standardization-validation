@@ -1,0 +1,64 @@
+{
+  "metrics": {
+    "overall_status": "PASS",
+    "datasets": [
+      {
+        "dataset": "aloha_sim",
+        "display_name": "ALOHA Sim",
+        "rows": 360,
+        "episodes": 2,
+        "observed_fps": 50.0044,
+        "expected_fps_config": 50.0,
+        "sampling_rate_error_pct": 0.01,
+        "timestamp_coverage_pct": 100.0,
+        "state_coverage_pct": 100.0,
+        "action_coverage_pct": 100.0,
+        "hard_errors": 0,
+        "warnings": 720,
+        "status": "PASS",
+        "timestamp_missing_rows": 0,
+        "non_monotonic_or_nonpositive_intervals": 0,
+        "duplicate_timestamps": 0,
+        "frame_index_gaps": 0,
+        "missing_state_rows": 0,
+        "missing_action_rows": 0,
+        "unspecified_coordinate_frame_rows": 360,
+        "unspecified_unit_rows": 360
+      },
+      {
+        "dataset": "pusht",
+        "display_name": "PushT",
+        "rows": 360,
+        "episodes": 3,
+        "observed_fps": 10.0003,
+        "expected_fps_config": 10.0,
+        "sampling_rate_error_pct": 0.0,
+        "timestamp_coverage_pct": 100.0,
+        "state_coverage_pct": 100.0,
+        "action_coverage_pct": 100.0,
+        "hard_errors": 0,
+        "warnings": 720,
+        "status": "PASS",
+        "timestamp_missing_rows": 0,
+        "non_monotonic_or_nonpositive_intervals": 0,
+        "duplicate_timestamps": 0,
+        "frame_index_gaps": 0,
+        "missing_state_rows": 0,
+        "missing_action_rows": 0,
+        "unspecified_coordinate_frame_rows": 360,
+        "unspecified_unit_rows": 360
+      }
+    ],
+    "validation_policy": "Missing timestamps/state/actions, duplicate timestamps and non-positive time intervals fail. Unspecified units/frames and frame-index gaps warn; they are not silently guessed."
+  },
+  "snapshot": {
+    "snapshot_id": "snapshot-20261209T153429Z-239980dc",
+    "hash_matches": true,
+    "row_count_matches": true,
+    "actual_rows": 720,
+    "manifest_rows": 720,
+    "independent_validation": "PASS"
+  },
+  "snapshot_dir": "/mnt/data/robotics_dataset_pipeline/outputs/snapshots/snapshot-20261209T153429Z-239980dc",
+  "output_dir": "/mnt/data/robotics_dataset_pipeline/outputs"
+}

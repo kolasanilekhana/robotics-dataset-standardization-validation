@@ -1,0 +1,21 @@
+{
+  "datasets": {
+    "pusht": {
+      "display_name": "PushT",
+      "repo_id": "lerobot/pusht",
+      "expected_fps": 10.0,
+      "coordinate_frame": "dataset_defined",
+      "position_unit": "dataset_defined",
+      "angle_unit": "dataset_defined"
+    },
+    "aloha_sim": {
+      "display_name": "ALOHA Sim Transfer Cube (Human Demonstrations)",
+      "repo_id": "lerobot/aloha_sim_transfer_cube_human",
+      "expected_fps": 50.0,
+      "coordinate_frame": "dataset_defined",
+      "position_unit": "dataset_defined",
+      "angle_unit": "dataset_defined"
+    }
+  },
+  "notes": "Expected rates are configurable assumptions for diagnostics, not metadata overrides. Set to null to disable expected-rate checks. Dataset-defined units/frames are deliberately not guessed. The ALOHA Sim source is lerobot/aloha_sim_transfer_cube_human."
+}

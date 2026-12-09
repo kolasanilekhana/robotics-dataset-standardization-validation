@@ -1,0 +1,8 @@
+.venv/
+__pycache__/
+.pytest_cache/
+.ruff_cache/
+*.py[cod]
+.DS_Store
+# Raw robot datasets can be very large; keep them outside Git.
+data/raw/

@@ -1,0 +1,22 @@
+{
+  "snapshot_id": "snapshot-20261209T153410Z-239980dc",
+  "created_utc": "2026-12-09T15:34:10.532528+00:00",
+  "schema_version": "1.0.0",
+  "row_count": 720,
+  "dataset_names": [
+    "aloha_sim",
+    "pusht"
+  ],
+  "sha256": "239980dc3d4bba4d816915965fc00084796017f66da7b500c690ab0c883c0a6f",
+  "table_file": "unified_dataset.csv",
+  "table_format": "csv",
+  "overall_quality_status": "PASS",
+  "provenance": {
+    "mode": "synthetic_demo",
+    "warning": "Synthetic fixtures only; not real PushT or ALOHA recordings."
+  },
+  "runtime": {
+    "python": "3.13.5",
+    "pandas": "2.2.3"
+  }
+}
