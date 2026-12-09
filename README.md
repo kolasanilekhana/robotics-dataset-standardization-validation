@@ -28,14 +28,15 @@ The pipeline follows these stages:
 flowchart TD
     A["Input Robotics Datasets<br/>CSV / Parquet / LeRobot-style data"]
     B["Data Ingestion<br/>Read and extract records"]
-    C["Schema Standardization<br/>Align timestamps, states, actions,<br/>episode and frame indices"]
-    D["Data Validation<br/>Check missing values, timestamps,<br/>frame gaps and sampling rates"]
+    C["Schema Standardization<br/>Align timestamps, states, actions, episode and frame indices"]
+    D["Data Validation<br/>Check missing values, timestamps, frame gaps and sampling rates"]
     E["Quality Reports<br/>Generate metrics and visualizations"]
     F["Unified Dataset<br/>Export standardized records"]
-    G["Snapshot Creation<br/>Generate versioned snapshot<br/>and SHA-256 manifest"]
+    G["Snapshot Creation<br/>Generate versioned snapshot and SHA-256 manifest"]
     H["Independent Verification<br/>Verify snapshot integrity"]
 
-    A --> B --> C --> D --> E
+    A --> B --> C --> D
+    D --> E
     D --> F
     F --> G --> H
 ```
